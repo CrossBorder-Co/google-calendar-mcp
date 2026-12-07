@@ -1,6 +1,5 @@
 import { defineConfig } from 'vitest/config'
 import { loadEnv } from 'vite'
-import 'dotenv/config';
 
 export default defineConfig({
   test: {
